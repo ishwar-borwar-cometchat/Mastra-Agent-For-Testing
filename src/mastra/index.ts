@@ -6,3 +6,5 @@ export const mastra = new Mastra({
     customerSupportAgent,
   },
 });
+
+export default mastra;
