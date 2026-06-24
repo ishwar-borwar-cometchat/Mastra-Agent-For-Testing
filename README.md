@@ -1,6 +1,6 @@
 # Mastra Agent For Testing
 
-A Customer Support Agent built with Mastra framework.
+A Customer Support Agent built with Mastra framework for CometChat BYO Agent integration.
 
 ## Setup
 
@@ -8,6 +8,12 @@ A Customer Support Agent built with Mastra framework.
 2. Run `npm install`
 3. Run `npm run dev` to start the Mastra dev server
 
+## Agent
+
+- **Name:** Customer Support Agent
+- **ID:** `customerSupportAgent`
+- **Model:** GPT-4o
+
 ## Deployment
 
-Deploy via Mastra Cloud by linking this repository.
+Deployed via Mastra Cloud. Push to `main` to trigger redeployment.
